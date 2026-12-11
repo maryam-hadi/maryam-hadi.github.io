@@ -14,7 +14,7 @@ h1,h2{margin:0;line-height:1.2;text-wrap:balance}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .head{text-align:center}
-.emb{width:132px;height:132px;margin:0 auto 18px;display:block}
+.ph{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:50% 30%;display:block;margin:0 auto 18px;border:4px solid var(--card);box-shadow:0 0 0 2px var(--acc),0 14px 30px -14px rgba(22,48,54,.5)}
 .emb .s{fill:none;stroke:var(--acc);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:200;stroke-dashoffset:200;animation:d 1.6s .2s ease-out forwards}
 @keyframes d{to{stroke-dashoffset:0}}
 h1{font-size:34px;font-weight:800}
@@ -50,11 +50,7 @@ footer{margin-top:44px;text-align:center;color:var(--soft);font-size:13px}
 <body>
 <main class="wrap">
 <header class="head">
-  <svg class="emb" viewBox="0 0 132 132" aria-hidden="true">
-    <circle cx="66" cy="66" r="62" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
-    <path class="s" d="M66 98 V58 M66 72 C 52 70, 44 60, 44 46 C 58 48, 66 56, 66 72 M66 64 C 78 62, 88 54, 90 40 C 76 42, 68 50, 66 64"/>
-    <path d="M38 98 H94" stroke="var(--warm)" stroke-width="3.5" stroke-linecap="round"/>
-  </svg>
+  <img class="ph" src="photo.jpg" alt="مریم هادی" width="140" height="140">
   <h1>مریم هادی</h1>
   <p class="role">درمانگر تحلیلی | سلامت روان مهاجران</p>
   <p class="intro">مهاجرت فقط جابه‌جا شدن نیست؛ از نو ساختن خود است. همراه ایرانیان خارج از کشور و خانواده‌هایشان.</p>
@@ -70,7 +66,7 @@ footer{margin-top:44px;text-align:center;color:var(--soft);font-size:13px}
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
     <span><b>دایرکت اینستاگرام</b><small>‎@mentalhealthelevate</small></span>
   </a>
-  <a class="btn" href="../about.html">
+  <a class="btn" href="about.html">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
     <span><b>آشنایی با من و رزومه</b><small>روان‌شناسی بالینی دانشگاه تهران، پژوهش سلامت خانواده در پردو</small></span>
   </a>
